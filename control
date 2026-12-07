@@ -1,0 +1,9 @@
+Package: com.zaka.douyinbubble
+Name: 气泡解锁
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: 抖音个性装扮 / 聊天气泡 本地解锁（JSON 层 + 模型层 + 缓存层）
+Maintainer: zaka
+Author: zaka
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
